@@ -1,5 +1,13 @@
 # MedTranslate Service (MS2)
 
+> **In English.** This service translates medical text without damaging what must stay exact: codes (ICD-10), dosages and dates. It accepts plain text, nested JSON and medical profiles from QR codes, and returns the same structure translated. Medical terms are protected by a glossary with approximate matching, and the translation model is NLLB-200.
+>
+> **Python · FastAPI · NLLB-200 · Transformers**
+>
+> Team project, forked from [AnesHannachi/medtranslate-service-NLP](https://github.com/AnesHannachi/medtranslate-service-NLP). I wrote most of the translation part: the glossary protection, the structured JSON translation and the error handling.
+>
+> The full documentation below is in French.
+
 Microservice de traduction médicale basé sur **FastAPI** et **NLLB-200**.
 Ce service expose des APIs pour traduire du texte brut, des objets JSON imbriqués (données structurées) et des profils médicaux (issus de QR Codes) tout en préservant le format et les données non traduisibles (codes ICD-10, dosages, dates).
 
